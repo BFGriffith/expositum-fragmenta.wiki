@@ -42,3 +42,18 @@
 ## pushing an “altered history” branch:
 * After rewriting history, you’ll need to use [`--force`](https://git-scm.com/docs/git-push#Documentation/git-push.txt---force) when pushing.
 > git push --force origin master…
+---
+## nuke the history of a GitHub Wiki so that only the most recent revision of the Wiki’s content is available
+```
+# clone the Wiki…
+git clone https://github.com/[user]/[repo].wiki.git
+# remove the .git folder
+rm -rf .git
+# reconstruct the local repo with only latest content
+git init
+git add .
+git commit -m "Initial commit"
+# force push to GitHub
+git remote add origin <github-uri>
+git push -u --force origin master
+```
