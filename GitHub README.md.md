@@ -4,3 +4,4 @@
   * When used that way, even stuff like animations within them play❕ 🤯
 * `SVG` has nodes like `<text>` for textual content, but also `<foreignObject>` for `HTML` content…
 * `SVG` also supports `<style>` tags.
+* [awesome GitHub profile README.md examples](https://github.com/abhisheknaiidu/awesome-github-profile-readme)
