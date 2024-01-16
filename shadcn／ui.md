@@ -1,4 +1,4 @@
-# [`shadcn／ui`](https://ui.shadcn.com) 🧩 components꞉Library alternative using [`Tailwind`](https://v2.tailwindcss.com)＋[`Radix`](https://www.radix-ui.com) helpers
+# 🧩 [components꞉Library alternative](https://ui.shadcn.com) using [`Tailwind`](https://v2.tailwindcss.com)＋[`Radix`](https://www.radix-ui.com) helpers
 > Beautifully designed components that you can copy＆paste into your apps… Accessible. Customizable. Open-Source.
 ## [🗄 GitHub 🗃 repository](https://github.com/shadcn-ui/ui)
 > [`shadcn／ui`](https://ui.shadcn.com/) is NOT a traditional component library; it’s a collection of reusable components that you can conveniently copy＆paste＆customize within your apps!
