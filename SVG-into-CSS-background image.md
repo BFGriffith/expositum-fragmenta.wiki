@@ -43,7 +43,7 @@ background-image:
   url( '/path/image-2.svg' ),
   url( '/path/image-3.svg' );
 ```
-> You can mix images, SVG data URIs, and CSS gradients, but must overlap images with transparency or take advantage of the background blending mode previously discussed; otherwise, you’ll only see one background, which will be the first image is on top of the background stack.
+> You can mix images, SVG data URIs, and CSS gradients, but must overlap images with transparency or take advantage of the background blending mode previously discussed; otherwise, you’ll only see one background, which will be the first image on top of the background stack.
 ```HTML
 <div id="multi-bg"> </div>
 <style>
