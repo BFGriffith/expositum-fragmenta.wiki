@@ -1,49 +1,49 @@
-## CONVERTERS
-* When using the tool below to convert SVG code to Data URI, follow these tips for best results…
-1) Optimize your SVG code to take out unnecessary code and keep your CSS shorter. Here is a guide to [SVG Optimization](https://www.svgbackgrounds.com/how-to-optimize-and-reduce-the-file-size-of-svg-images/).
-2) Remove commented-out code before inserting your code.
-3) When using the legacy browser support option, classes won’t work within URL-encoded data URIs. You should replace classes with the direct use of SVG attributes, such as `fill='#F00'`
-When you use an SVG as a background image in CSS, there’re a few CSS properties that’ll help position＆size the background design as desired. Learn [how to add SVGs as CSS Backgrounds](https://www.svgbackgrounds.com/how-to-add-svgs-with-css-background-image/).
-### [SVG to CSS converter](https://www.svgbackgrounds.com/tools/svg-to-css/)
-> This tool converts SVG code into a Data URI, which is an encoded URL format that can be used as a background-image source. In plain terms, you can place this converted SVG code directly into CSS and thus avoid the need for uploading image files, cutting down on the number of server requests!
-### [SVG “OMG” optimizer](https://jakearchibald.github.io/svgomg/)
+## 🛠 CONVERTERS 🔃
+* When using the tool below to convert SVG code into Data URI, follow these tips for best results…
+1) Optimize your SVG code to take out unnecessary code as well as keep your CSS shorter. Here is a guide to [SVG Optimization](https://www.svgbackgrounds.com/how-to-optimize-and-reduce-the-file-size-of-svg-images/).
+2) Remove commented‑out code before inserting your code.
+3) When using the “legacy browser support” option, CSS classes won’t work within URL‑encoded data URIs, so you should replace classes with the direct use of SVG attributes, such as `fill='#F00'`
+When you use an SVG as a background image in CSS, there’re a few CSS properties that’ll help position＆size the background design as desired. Learn [how to add SVGs as CSS backgrounds](https://www.svgbackgrounds.com/how-to-add-svgs-with-css-background-image/).
+### 🛠 [SVG to CSS converter](https://www.svgbackgrounds.com/tools/svg-to-css/) 🔃
+> This tool converts SVG code into a Data URI, which is an encoded URL format that can be used as a `background-image` source; essentially, this conveniently converts SVG code directly into CSS and thus avoids any need for uploading image files, cutting down on the number of server requests!
+### 🛠 [SVG “OMG” optimizer](https://jakearchibald.github.io/svgomg/) 📉
 ---
-## CSS background-image properties꞉
-> After you place your file path or SVG code into the `background-image` property, you can further tweak how the background displays. The great thing about using an SVG as a CSS background-image is that they can be styled with CSS background properties…
+## CSS `background-image` properties꞉
+> After you place your file “path” or SVG code into the `background-image` property, you can further tweak how the background displays. Indeed, and important advantage of using an SVG as a CSS `background-image` is that it can be styled with CSS background properties…
 #### Background-attachment꞉
 * Example values꞉ `scroll; fixed; local;`
-> The attachment specifies how the background moves relative to the user’s screen. When the user scrolls, the background can scroll along with a given section, or stay put (fixed).
+> The attachment specifies how the background moves relative to the user’s screen; when the user scrolls, the background can `scroll` along with a given section, or stay put (`fixed`).
 #### Background-position꞉
 * Example values꞉ `center; top left; 50% 50%; right 30px bottom 15px;`
-> The background-position determines where the image is displayed within its container. The center keyword is great with large backgrounds and at making patterns symmetrical. With smaller backgrounds, you may reach for a combo of keywords and lengths to place the background image more precisely.
+> The background-position determines where the image is displayed within its container; the `center` keyword is great for large backgrounds or for making patterns symmetrical. With smaller backgrounds, one might use a combination of keywords＆lengths to place the background image more precisely.
 #### Background-size꞉
 * Example values꞉ `cover; contain; 500px 250px; auto;`
-> This controls how big or small the image displays. A value of `cover` forces the image to fill its entire containing element in proportion, and either the excess width or height will get clipped. A value of `contain` is similar in that it fills its container in proportion, but without clipping. You can also provide a specific width＆height value.
+> This controls how large or small the image displays; a value of `cover` forces the image to fill its entire containing element in proportion, and either the excess width or height will get clipped — whereas a value of `contain` is similar in that it fills its container in proportion, but without clipping. A specific width＆height value may also be provided.
 #### Background-repeat꞉
 * Example values꞉ `no-repeat; repeat; repeat-x;`
-> The background-repeat property allows you to tile the background image into a pattern.
+> The `background-repeat` property allows tiling the background image into a pattern.
 #### Background-color꞉
-* Example values꞉ red; #F00; rgb(0,255,165);
-> SVGs are a transparent image format, so if the SVG elements do not cover the entire viewBox, the background color will be visible behind your SVG.
+* Example values꞉ `red; #F00; rgb(0,255,165);`
+> SVGs are a transparent image format, so if the SVG elements don’t cover the entire viewBox, the background color will be visible behind your SVG.
 #### Background-origin꞉
 * Example values꞉ `border-box; padding-box; content-box;`
-> The origin determines the boundary of the background’s container… `border-box` will stretch the background area for the entire container, while the `padding-box` and `content-box` values shrink the background area within the border and inside the padding respectively.
+> The origin determines the boundary of the background’s container… `border-box` will stretch the background area for the entire container, while the `padding-box` and `content-box` values shrink the background area within the border or inside the padding, respectively.
 #### Background-clip꞉
 * Example values꞉ `border-box; padding-box; content-box;`
-> Similar to `background-origin`, this property defines the background area, with one difference꞉ the background doesn’t resize, but instead crops the background image to fit in the assigned boundary.
+> Similarly to `background-origin`, this property defines the background area, but with one key difference꞉ the background doesn’t resize, but instead crops the background image to fit within the assigned boundary.
 #### Background-blend-mode꞉
 * Example values꞉ `multiply; screen; overlay, color-dodge, color;`
-> This property blends the colors of the target background with what is visible behind the target element, blending into a single colorful result. The blend modes are essentially the browser version of Photoshop’s blending modes.
+> This property blends the colors of the target background with what is visible behind the target element, blending into a single colorful result… These blend modes are essentially a browser version of Photoshop’s blending modes!
 ---
-## Layering multiple background images
-> “Background-image” can hold multiple background image layers to achieve cool effects. To create these image layers, comma-separate each image value in a single background-image property. Then when you use any related background properties, comma-separate those varied values to coincide with the images, or instead use a single value which will apply to all images the same.
+## Layering multiple background images!
+> “Background-image” can hold multiple background image layers to achieve impressive effects. To create these image layers, comma-separate each image value in a single `background-image` property. Then when you use any related background properties, comma‑separate those varied values to coincide with the images, or instead use a single value which will apply to all images the same.
 ```CSS
 background-image:
   url( '/path/image-1.svg' ),
   url( '/path/image-2.svg' ),
   url( '/path/image-3.svg' );
 ```
-> You can mix images, SVG data URIs, and CSS gradients, but you need to overlap images with transparency or take advantage of the background-blend-mode previously discussed. Otherwise you’ll only see one background. The first image is on top of the background stack.
+> You can mix images, SVG data URIs, and CSS gradients, but must overlap images with transparency or take advantage of the background blending mode previously discussed; otherwise, you’ll only see one background, which will be the first image is on top of the background stack.
 ```HTML
 <div id="multi-bg"> </div>
 <style>
