@@ -1,1 +1,1 @@
-Welcome to the expositum-fragmenta wiki!
+🖖🏼 WELCOME to the 📒 `“documentum 📜 fragmenta”` 🧩 [`Wiki`](https://github.com/BFGriffith/expositum-fragmenta/wiki) of the 🪧 [Expositum Fragmenta](https://bfgriffith.github.io/expositum-fragmenta/) 🧱 project❕
