@@ -36,6 +36,8 @@
 ---
 ### 俳句
 > javascript fatigue:
+> 
 > longing for a hypertext
+> 
 > already in hand
 * [`htm𝔁` sucks‽😂](https://htmx.org/essays/htmx-sucks/)
