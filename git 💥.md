@@ -57,3 +57,14 @@ git commit -m "Initial commit"
 git remote add origin <github-uri>
 git push -u --force origin master
 ```
+---
+## use `git worktree` to work on multiple branches simultaneously
+> A git repository can support multiple working trees, allowing you to check out more than one branch at a time…
+* **`git worktree add`** `-f` `--detach` `--checkout` `--lock` `--reason` <string> `--orphan` `-b` | `-B` <new-branch> <path> <commit-ish>
+* **`git worktree list`** `-v` | `--porcelain` `-z`
+* **`git worktree lock`** `--reason` <string> <worktree>
+* **`git worktree move`** <worktree> <new-path>
+* **`git worktree prune`** `-n` `-v` `--expire` <expire>
+* **`git worktree remove`** `-f` <worktree>
+* **`git worktree repair`** <path>…
+* **`git worktree unlock`** <worktree>
